@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="12" viewBox="0 0 840 12" role="presentation">
-<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="200" y1="0" y2="0">
-  <stop offset="0" stop-color="#a78bfa" stop-opacity="0"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
-  <animateTransform attributeName="gradientTransform" type="translate" values="-220 0;860 0" dur="5s" repeatCount="indefinite"/>
-</linearGradient></defs>
-<rect y="5.5" width="840" height="1" fill="#21262d"/>
-<rect y="5" width="840" height="2" fill="url(#g)"/>
-</svg>

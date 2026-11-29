@@ -41,15 +41,6 @@ Into native UI, local AI, React, FastAPI, browser extensions and clean product d
 </a>
 <sub>&nbsp;&nbsp;↳ <a href="https://musical-souffle-2db6f7.netlify.app/">live demo</a> · <a href="https://github.com/meytyy/quizloom">source</a></sub>
 
-<a href="https://github.com/meytyy/focus-fox">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-focusfox-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-focusfox-light.svg">
-    <img alt="FocusFox: a calm focus timer that pauses distracting sites" src="./assets/card-focusfox-dark.svg" width="100%">
-  </picture>
-</a>
-<sub>&nbsp;&nbsp;↳ <a href="https://meytyy.github.io/focus-fox/">live demo</a> · <a href="https://github.com/meytyy/focus-fox/releases">releases</a> · <a href="https://github.com/meytyy/focus-fox">source</a></sub>
-
 <br>
 <br>
 

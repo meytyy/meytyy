@@ -32,15 +32,6 @@ Into native UI, local AI, React, FastAPI, browser extensions and clean product d
 </a>
 <sub>&nbsp;&nbsp;↳ <a href="https://github.com/meytyy/kern/releases">download for macOS &amp; Windows</a> · <a href="https://github.com/meytyy/kern">source</a></sub>
 
-<a href="https://github.com/meytyy/quizloom">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-quizloom-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-quizloom-light.svg">
-    <img alt="Quizloom: turn study materials into quizzes, flashcards and notes" src="./assets/card-quizloom-dark.svg" width="100%">
-  </picture>
-</a>
-<sub>&nbsp;&nbsp;↳ <a href="https://musical-souffle-2db6f7.netlify.app/">live demo</a> · <a href="https://github.com/meytyy/quizloom">source</a></sub>
-
 <br>
 <br>
 

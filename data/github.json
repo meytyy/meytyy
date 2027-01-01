@@ -1,0 +1,72 @@
+{
+  "scope": [
+    "meytyy",
+    "Europe/Istanbul"
+  ],
+  "data": {
+    "projects": {
+      "kern": [
+        "Rust",
+        1
+      ],
+      "meytyy": [
+        null,
+        0
+      ],
+      "Pippo": [
+        "Rust",
+        1
+      ],
+      "portfolio": [
+        "TypeScript",
+        0
+      ]
+    },
+    "languages": {
+      "Rust": 1562209,
+      "TypeScript": 104310,
+      "CSS": 42063,
+      "Python": 22987,
+      "Swift": 8441,
+      "PowerShell": 7194,
+      "Shell": 6915,
+      "JavaScript": 5089,
+      "HTML": 4440,
+      "Tree-sitter Query": 3629
+    },
+    "log": [
+      [
+        "portfolio",
+        "Redesign portfolio with natural portrait, interactive project galleries and localized case"
+      ],
+      [
+        "kern",
+        "KERN 0.1.5"
+      ],
+      [
+        "kern",
+        "Windows check: expected values measured on the runner"
+      ],
+      [
+        "kern",
+        "Windows check: wheel direction without a leading minus (PowerShell read it as a parameter)"
+      ],
+      [
+        "kern",
+        "Test driver: the picture reports the scroll events it got"
+      ],
+      [
+        "kern",
+        "Windows video opens files with non-ASCII paths; player keys work with the Fn flag"
+      ]
+    ],
+    "days": {
+      "2026-04-06": 3,
+      "2026-08-29": 1,
+      "2026-11-07": 11,
+      "2026-11-08": 14,
+      "2026-12-28": 1
+    },
+    "start": "2026-01-02"
+  }
+}

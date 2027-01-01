@@ -1,59 +1,62 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Alex: developer building small, useful products" src="./assets/header-dark.svg" width="100%">
+  <source type="image/svg+xml" srcset="./assets/room.svg">
+  <img src="./assets/room.png" alt="Alex’s studio in Antalya. A live commit log glows on the desk while an orange cat sleeps by the window." width="100%">
 </picture>
 
-<br>
-<br>
+<img align="right" src="https://github.com/meytyy.png?size=192" alt="Alex Sedov" width="88">
 
-I build desktop apps, web tools and small experiments, mostly in **Rust**, **Python** and **TypeScript**.
-Into native UI, local AI, React, FastAPI, browser extensions and clean product design.
+# Alex Sedov
 
-<br>
+**Full-Stack Developer & Product Builder**
 
-### ◆ Building
+I build desktop applications, web products and automation tools. Mostly working with Rust, Python and TypeScript, with a focus on native interfaces, local AI and clean product design.
 
-<a href="https://github.com/meytyy/Pippo">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-pippo-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-pippo-light.svg">
-    <img alt="Pippo: local voice dictation into any app" src="./assets/card-pippo-dark.svg" width="100%">
-  </picture>
-</a>
-<sub>&nbsp;&nbsp;↳ <a href="https://github.com/meytyy/Pippo/releases/latest">download for macOS &amp; Windows</a> · <a href="https://github.com/meytyy/Pippo">source</a></sub>
+### `01 /` Statistics
 
-<a href="https://github.com/meytyy/kern">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-kern-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-kern-light.svg">
-    <img alt="KERN: native code editor written in Rust" src="./assets/card-kern-dark.svg" width="100%">
-  </picture>
-</a>
-<sub>&nbsp;&nbsp;↳ <a href="https://github.com/meytyy/kern/releases">download for macOS &amp; Windows</a> · <a href="https://github.com/meytyy/kern">source</a></sub>
+<img src="./assets/stats.svg" width="100%" alt="Public commits, pull requests, stars received, public repositories and longest commit streak">
 
-<br>
-<br>
+<sub>Commits and streak cover 365 days on the default branches of my public, non-fork projects. Profile updates and automation are excluded. PRs count public pull requests I’ve opened. Stars and repository totals cover my public repositories.</sub>
 
-### ◆ Stack
+<details>
+<summary>Read the stats and recent commits as text</summary>
 
-<img src="https://skillicons.dev/icons?i=rust,tauri,py,ts,js,react,nodejs,fastapi,tailwind,vite,postgres,docker,githubactions&theme=dark&perline=13" alt="Rust, Tauri, Python, TypeScript, JavaScript, React, Node.js, FastAPI, Tailwind, Vite, PostgreSQL, Docker, GitHub Actions">
+<!-- studio:start -->
+<p>commits <b>30</b> · public PRs <b>0</b> · stars <b>2</b> · public repos <b>4</b> · best run (days) <b>2</b></p>
+<ul>
+<li><code>portfolio</code> Redesign portfolio with natural portrait, interactive project galleries and localized case…</li>
+<li><code>kern</code> KERN 0.1.5</li>
+<li><code>kern</code> Windows check: expected values measured on the runner</li>
+<li><code>kern</code> Windows check: wheel direction without a leading minus (PowerShell read it as a parameter)…</li>
+<li><code>kern</code> Test driver: the picture reports the scroll events it got</li>
+<li><code>kern</code> Windows video opens files with non-ASCII paths; player keys work with the Fn flag</li>
+</ul>
+<!-- studio:end -->
 
-<br>
-<br>
+</details>
 
-### ◆ Activity
+### `02 /` Featured projects
+
+<a href="https://github.com/meytyy/kern"><img src="./assets/kern.svg" width="100%" alt="KERN · Native Rust editor with Git, terminal, LSP and AI"></a>
+
+[Source](https://github.com/meytyy/kern) · [Download for macOS & Windows](https://github.com/meytyy/kern/releases)
+
+<a href="https://github.com/meytyy/Pippo"><img src="./assets/pippo.svg" width="100%" alt="Pippo · Local voice dictation into any app"></a>
+
+[Source](https://github.com/meytyy/Pippo) · [Download for macOS & Windows](https://github.com/meytyy/Pippo/releases/latest)
+
+### `03 /` Tech stack
+
+**Languages**　`Rust` `Python` `TypeScript` `JavaScript` `Swift`<br>
+**Frameworks**　`React` `Next.js` `FastAPI` `Tauri`<br>
+**Data & tools**　`PostgreSQL` `Redis` `Docker` `Git`
+
+### `04 /` Activity
+
+<img src="./assets/activity.svg" width="100%" alt="Daily public project commits over the last 365 days, Monday first">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meytyy/meytyy/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meytyy/meytyy/output/snake.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/meytyy/meytyy/output/snake.svg" width="100%">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/meytyy/meytyy/output/snake.svg" width="100%">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
-  <img alt="" src="./assets/divider-dark.svg" width="100%">
-</picture>
-
-<p align="center"><sub>build · test · improve · repeat</sub></p>
+<sub>[Inside the studio](./DEVELOPMENT.md) · Weather by [Open-Meteo](https://open-meteo.com/) · [Static room](./assets/room.png)</sub>

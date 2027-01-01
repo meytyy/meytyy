@@ -3,8 +3,6 @@
   <img src="./assets/room.png" alt="Alex’s studio in Antalya. A live commit log glows on the desk while an orange cat sleeps by the window." width="100%">
 </picture>
 
-<img align="right" src="https://github.com/meytyy.png?size=192" alt="Alex Sedov" width="88">
-
 # Alex Sedov
 
 **Full-Stack Developer & Product Builder**
